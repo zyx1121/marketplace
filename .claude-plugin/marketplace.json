@@ -186,6 +186,16 @@
         "url": "https://github.com/zyx1121/paper-generator.git",
         "sha": "bc0efb299d69778410a04dba4faf260d3d84cb9d"
       }
+    },
+    {
+      "name": "egm",
+      "version": "0.2.0",
+      "description": "Google's Elephant-Goldfish Model: draft documents with context, review them with fresh agents, and report drift between documents and code.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/google/elephant-goldfish-model.git",
+        "sha": "7d57f8a1a64677669c3c56fe70155f3ecd9e2cd8"
+      }
     }
   ]
 }
