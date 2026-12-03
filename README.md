@@ -51,6 +51,7 @@ Codex: `codex plugin marketplace add zyx1121/marketplace`, then `codex plugin ad
 | [i-have-dyslexia](https://github.com/zyx1121/i-have-dyslexia) | 0.2.0 | Replies shaped for a dyslexic reader. |
 | [admiralty-code](https://github.com/zyx1121/admiralty-code) | 0.1.0 | Grade each reported claim by source reliability and credibility. |
 | [paper-generator](https://github.com/zyx1121/paper-generator) | 0.7.2 | From research idea to LaTeX paper, with simulated peer review. |
+| [egm](https://github.com/google/elephant-goldfish-model) | 0.2.0 | Fresh-agent document review and doc-to-code drift reports, by Google (third party). |
 
 Use the task-web skill in zyx for a personal page and fde for a configured client environment. Use both when a personal task runs in an FDE workspace.
 

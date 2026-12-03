@@ -53,6 +53,7 @@ Codex：先 `codex plugin marketplace add zyx1121/marketplace`，再 `codex plug
 | [i-have-dyslexia](https://github.com/zyx1121/i-have-dyslexia) | 0.2.0 | 把回复整理成阅读障碍者好读的格式。 |
 | [admiralty-code](https://github.com/zyx1121/admiralty-code) | 0.1.0 | 用 Admiralty Code 标出每项回报的来源可靠度与可信度。 |
 | [paper-generator](https://github.com/zyx1121/paper-generator) | 0.7.2 | 从研究想法到 LaTeX 论文，含模拟审稿。 |
+| [egm](https://github.com/google/elephant-goldfish-model) | 0.2.0 | 用全新的 agent 审文件、比对文件和代码的差异，Google 出品(第三方)。 |
 
 个人页面用 zyx 的 task-web skill，已配置好的客户环境用 fde。个人任务运行在 FDE 工作区时，两个一起用。
 
