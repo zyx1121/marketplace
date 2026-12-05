@@ -9,11 +9,11 @@
     {
       "name": "fde",
       "description": "Agent-driven client POCs with shared skills, MCP tools, and scripts.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/fde.git",
-        "sha": "481ef2dfdf10bdc04d3bdbffef4b7fb6f8dd00fd"
+        "sha": "965e7802dc441bf03154689d80a1c135c65ef5ea"
       }
     },
     {
@@ -59,11 +59,11 @@
     {
       "name": "zyx",
       "description": "Skills for slides, docs, academic writing, Next.js and the dev workflow.",
-      "version": "0.69.1",
+      "version": "0.69.2",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/plugin.git",
-        "sha": "c0abbba14ef00710f724e55978144baa7832aea9"
+        "sha": "cb93217a5208f788d18735adfc8abfb9332afd32"
       }
     },
     {
