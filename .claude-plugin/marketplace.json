@@ -9,11 +9,11 @@
     {
       "name": "fde",
       "description": "Agent-driven client POCs with shared skills, MCP tools, and scripts.",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/fde.git",
-        "sha": "965e7802dc441bf03154689d80a1c135c65ef5ea"
+        "sha": "4a7a97c45364b70b203b1788bd7615a570f588bc"
       }
     },
     {

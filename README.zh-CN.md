@@ -35,7 +35,7 @@ Codex：先 `codex plugin marketplace add zyx1121/marketplace`，再 `codex plug
 
 | 插件 | 版本 | 用途 |
 |---|---|---|
-| [fde](https://github.com/zyx1121/fde) | 0.2.2 | 用共用的 skill、MCP 工具和脚本搭建并运维客户 POC。 |
+| [fde](https://github.com/zyx1121/fde) | 0.2.3 | 用共用的 skill、MCP 工具和脚本搭建并运维客户 POC。 |
 | [pve](https://github.com/zyx1121/pve) | 0.2.0 | 通过 MCP 操作 Proxmox guest、端口转发、内部 DNS 和 Caddy。 |
 | [nycu](https://github.com/zyx1121/nycu) | 0.4.0 | 通过 MCP 使用阳明交大门户网站、E3、公开课表和兼任签到。 |
 | [macos](https://github.com/zyx1121/macos) | 0.3.0 | 通过 MCP 使用日历、提醒事项、备忘录、邮件草稿、Safari 和截图。 |
