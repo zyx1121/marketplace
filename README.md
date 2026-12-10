@@ -35,7 +35,7 @@ Codex: `codex plugin marketplace add zyx1121/marketplace`, then `codex plugin ad
 |---|---|---|
 | [fde](https://github.com/zyx1121/fde) | 0.2.3 | Build and operate live client POCs with shared skills, MCP tools and scripts. |
 | [pve](https://github.com/zyx1121/pve) | 0.2.0 | Proxmox guests, port forwarding, internal DNS and Caddy through MCP. |
-| [nycu](https://github.com/zyx1121/nycu) | 0.7.0 | NYCU portal, E3 coursework, the public timetable, part-time attendance and university payments through MCP. |
+| [nycu](https://github.com/zyx1121/nycu) | 0.7.1 | NYCU portal, E3 coursework, the public timetable, part-time attendance and university payments through MCP. |
 | [macos](https://github.com/zyx1121/macos) | 0.3.1 | Calendar, Reminders, Notes, Mail drafts, Safari and screenshots through MCP. |
 | [ubereats](https://github.com/zyx1121/ubereats) | 0.1.0 | Uber Eats order history, receipts and group-order ledgers through MCP. |
 | [zyx](https://github.com/zyx1121/plugin) | 0.72.0 | Skills for slides, documents, academic writing, Next.js and the dev workflow. |
