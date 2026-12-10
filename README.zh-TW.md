@@ -39,7 +39,6 @@ Codex：先 `codex plugin marketplace add zyx1121/marketplace`，再 `codex plug
 | [pve](https://github.com/zyx1121/pve) | 0.2.0 | 透過 MCP 操作 Proxmox guest、port forwarding、內部 DNS 和 Caddy。 |
 | [nycu](https://github.com/zyx1121/nycu) | 0.4.0 | 透過 MCP 使用陽明交大入口網站、E3、公開課表和兼任簽到。 |
 | [macos](https://github.com/zyx1121/macos) | 0.3.0 | 透過 MCP 使用行事曆、提醒事項、備忘錄、郵件草稿、Safari 和截圖。 |
-| [ubereats](https://github.com/zyx1121/ubereats) | 0.1.0 | 透過 MCP 查 Uber Eats 訂單紀錄、收據和團購帳本。 |
 | [zyx](https://github.com/zyx1121/plugin) | 0.72.0 | 簡報、文件、學術寫作、Next.js 和開發流程的 skill。 |
 | [tailscale](https://github.com/zyx1121/tailscale) | 0.1.0 | 透過 MCP 讀 Tailscale 裝置、線上的 policy 檔並驗證 policy，唯讀。 |
 | [stick](https://github.com/zyx1121/stick) | 0.2.0 | 透過 MCP 在 Linux 或 Windows 主機跑指令、操作 tmux 與 Windows 桌面。 |
