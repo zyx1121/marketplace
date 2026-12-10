@@ -29,11 +29,11 @@
     {
       "name": "nycu",
       "description": "NYCU portal, E3 coursework, public timetable, part-time attendance and university payments through MCP.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/nycu.git",
-        "sha": "89ab9816768e3a88214b61d0f1dd8bbab7a7ad8c"
+        "sha": "e775001b2bdbf50592553bc4f1628e44f12378e6"
       }
     },
     {
