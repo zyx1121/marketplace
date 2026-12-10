@@ -37,7 +37,7 @@ Codex: `codex plugin marketplace add zyx1121/marketplace`, then `codex plugin ad
 | [pve](https://github.com/zyx1121/pve) | 0.2.0 | Proxmox guests, port forwarding, internal DNS and Caddy through MCP. |
 | [nycu](https://github.com/zyx1121/nycu) | 0.9.0 | NYCU E3, timetable, registrar grades, course selection, class leave, phone directory, portal, attendance, payments and salary through MCP. |
 | [macos](https://github.com/zyx1121/macos) | 0.3.1 | Calendar, Reminders, Notes, Mail drafts, Safari and screenshots through MCP. |
-| [zyx](https://github.com/zyx1121/plugin) | 0.78.3 | Skills for slides, documents, academic writing, Next.js and the dev workflow. |
+| [zyx](https://github.com/zyx1121/plugin) | 0.78.4 | Skills for slides, documents, academic writing, Next.js and the dev workflow. |
 | [tailscale](https://github.com/zyx1121/tailscale) | 0.1.0 | Tailscale devices, the live policy file and policy validation through MCP, read-only. |
 | [stick](https://github.com/zyx1121/stick) | 0.2.0 | Commands on Linux or Windows hosts over ssh, tmux and a Windows desktop through MCP. |
 | [pcb](https://github.com/zyx1121/pcb) | 0.4.3 | KiCad PCB design order, headless KiCad gates and JLCPCB parts through MCP. |
