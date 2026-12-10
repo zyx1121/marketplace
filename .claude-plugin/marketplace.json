@@ -28,12 +28,12 @@
     },
     {
       "name": "nycu",
-      "description": "NYCU portal, E3 coursework, public timetable, part-time attendance and university payments through MCP.",
-      "version": "0.7.2",
+      "description": "NYCU E3, timetable, registrar grades, course selection, class leave, phone directory, portal, attendance, payments and salary through MCP.",
+      "version": "0.9.0",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/nycu.git",
-        "sha": "09d51afcf4040d84622a13eab7d7467eae63a889"
+        "sha": "ef256e9466d3b5b91900e9c7e4a8d96e58785a78"
       }
     },
     {
