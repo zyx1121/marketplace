@@ -47,16 +47,6 @@
       }
     },
     {
-      "name": "ubereats",
-      "description": "Uber Eats order history, receipts and group-order ledgers through MCP.",
-      "version": "0.1.0",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/zyx1121/ubereats.git",
-        "sha": "3fedf53be05cb64cbb82eea6304d1a5225c39e51"
-      }
-    },
-    {
       "name": "zyx",
       "description": "Skills for slides, docs, academic writing, Next.js and the dev workflow.",
       "version": "0.76.0",
