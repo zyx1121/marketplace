@@ -49,11 +49,11 @@
     {
       "name": "zyx",
       "description": "Skills for slides, docs, academic writing, Next.js and the dev workflow.",
-      "version": "0.79.1",
+      "version": "0.79.2",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/plugin.git",
-        "sha": "652570324e703bd1730625251958b1757224e273"
+        "sha": "dbba04d56bbd717a84d64df225fa0f14515581f7"
       }
     },
     {
@@ -88,12 +88,12 @@
     },
     {
       "name": "secret-mod",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "description": "Ask for credentials in a form, keep them in the macOS keychain, and run commands with them without showing the values to Claude. On Linux it reads the encrypted kilo-secrets file and lets a command write it.",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/secret-mod.git",
-        "sha": "19143fbd3c555e84d5b01e7407c7c7f5109df141"
+        "sha": "91a471ecda7ccf6d18edb8da45908c912489d140"
       }
     },
     {
