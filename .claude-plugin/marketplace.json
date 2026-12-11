@@ -29,11 +29,11 @@
     {
       "name": "nycu",
       "description": "NYCU E3, timetable, registrar, course selection and surveys, class leave, library, mail room, tuition, classrooms, student affairs, portal, attendance, payments and salary through MCP.",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/nycu.git",
-        "sha": "9ea0e1bc53cfe59621deb3ae75a31580c79d2440"
+        "sha": "7c7866977c6fa32ad64ee7ed20535523bd2bab45"
       }
     },
     {
