@@ -98,13 +98,13 @@
     },
     {
       "name": "hum",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "description": "A band above the prompt with every machine's CPU, memory and disk, read from sensorium.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/zyx1121/hum.git",
         "path": "plugin",
-        "sha": "ac882ad9331d79a2733d555768ea1433fabaad62"
+        "sha": "eb8d284eabf36c50544450f9346d70a6ad560d98"
       }
     },
     {
