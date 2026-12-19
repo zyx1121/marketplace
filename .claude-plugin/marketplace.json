@@ -49,11 +49,11 @@
     {
       "name": "zyx",
       "description": "Skills for slides, docs, academic writing, Next.js and the dev workflow.",
-      "version": "0.82.0",
+      "version": "0.83.0",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/plugin.git",
-        "sha": "efc4eccd10043032c9ba60c6fdcd5177c4c1285b"
+        "sha": "b8859a47ef91b99e72fb0a0b783d394bb698af81"
       }
     },
     {
