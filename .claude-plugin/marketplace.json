@@ -88,12 +88,12 @@
     },
     {
       "name": "secret-mod",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "description": "Ask for credentials in a form, keep them in the macOS keychain, and run commands with them without showing the values to Claude. On Linux it reads the encrypted kilo-secrets file and lets a command write it.",
       "source": {
         "source": "url",
         "url": "https://github.com/zyx1121/secret-mod.git",
-        "sha": "d8235a1b953eb0e19d2a19980f4b2e68dc00b297"
+        "sha": "6824c59de00f0687db39f889455baebada60b3c2"
       }
     },
     {
